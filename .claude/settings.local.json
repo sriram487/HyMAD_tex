@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdflatex -interaction=nonstopmode /home/sriram/Desktop/seismic_final/bare_conf.tex)",
+      "Bash(pdflatex -interaction=nonstopmode bare_conf.tex)",
+      "Bash(bibtex bare_conf)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
